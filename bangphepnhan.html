@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng nhân</title>
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid #000;
+            width: 90px;
+            height: 40px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<script>
+    document.write("<table>");
+
+    for (let i = 1; i <= 10; i++) {      // số bị nhân
+        document.write("<tr>");
+
+        for (let j = 1; j <= 10; j++) {  // số nhân
+            document.write(
+                "<td>" + i + " x " + j + " = " + (i * j) + "</td>"
+            );
+        }
+
+        document.write("</tr>");
+    }
+
+    document.write("</table>");
+</script>
+
+</body>
+</html>
